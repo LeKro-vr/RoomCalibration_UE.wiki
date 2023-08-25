@@ -31,7 +31,7 @@ First, a calibration position needs to be created in the Unreal Level.
 -	Add a Target Point to the Level by dragging it in the Viewport Window
 -	We advice to give the point a unique name: e.g. “CalibPoint”
 
-![Create Calibration Point in VR](figures/CreateTargetPoint.png)
+![[[figures/CreateTargetPoint.png](https://github.com/LeKro-vr/RoomCalibration_UE/blob/master/figures/CreateTargetPoint.png)]]
 
 
 
